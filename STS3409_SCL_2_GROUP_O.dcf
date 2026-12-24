@@ -1,0 +1,13 @@
+name: STS3409_SCL_2_GROUP_O
+title: STS3409_SCL_2_GROUP_O
+username: ainna
+account: ainna
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18667323
+appGuid:
+bundleId: 12976958
+url: https://ainna.shinyapps.io/STS3409_SCL_2_GROUP_O/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
